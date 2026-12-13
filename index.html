@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121212">
+<title>My Fitness Journey</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="rest" class="restbar" hidden><b id="rt">0:00</b><div class="rbar"><i id="rb"></i></div><button data-act="radd">+15s</button><button data-act="rskip">Skip</button></div>
+<main id="app"></main>
+<nav id="nav" class="nav">
+<button data-act="tab" data-v="today">Today</button>
+<button data-act="tab" data-v="week">Week</button>
+<button data-act="tab" data-v="progress">Progress</button>
+<button data-act="tab" data-v="settings">Settings</button>
+</nav>
+<div id="ov" class="ov" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
